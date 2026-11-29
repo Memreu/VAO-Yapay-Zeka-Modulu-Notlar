@@ -36,6 +36,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Ridge ve Lasso'yu Sıfırdan Yazmak: Katsayılar Neden Küçülür, Neden Tam Sıfır Olur?](ek-notlar/2026-11-25-ridge-ve-lasso-sifirdan-yumusak-esikleme.md)
     - [Geri Yayılımı (Backpropagation) Sıfırdan Yazmak: XOR, Zincir Kuralı ve Gradyan Kontrolü](ek-notlar/2026-11-27-geri-yayilimi-sifirdan-yazmak-xor-ve-gradyan-kontrolu.md)
     - [Dikkat (Attention) Mekanizmasını Sıfırdan Yazmak: Q·K, √d Ölçeklemesi ve Nedensel Maske](ek-notlar/2026-11-28-dikkat-mekanizmasini-sifirdan-yazmak-olcekleme-ve-maske.md)
+    - [Doğrusal SVM'i Sıfırdan Yazmak: Hinge Kaybı, Alt-Gradyan İnişi ve C'nin Etkisi](ek-notlar/2026-11-29-dogrusal-svm-sifirdan-hinge-kaybi-ve-c-parametresi.md)
 
 ## Nasıl Kullanılır?
 

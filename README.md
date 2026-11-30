@@ -37,6 +37,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Geri Yayılımı (Backpropagation) Sıfırdan Yazmak: XOR, Zincir Kuralı ve Gradyan Kontrolü](ek-notlar/2026-11-27-geri-yayilimi-sifirdan-yazmak-xor-ve-gradyan-kontrolu.md)
     - [Dikkat (Attention) Mekanizmasını Sıfırdan Yazmak: Q·K, √d Ölçeklemesi ve Nedensel Maske](ek-notlar/2026-11-28-dikkat-mekanizmasini-sifirdan-yazmak-olcekleme-ve-maske.md)
     - [Doğrusal SVM'i Sıfırdan Yazmak: Hinge Kaybı, Alt-Gradyan İnişi ve C'nin Etkisi](ek-notlar/2026-11-29-dogrusal-svm-sifirdan-hinge-kaybi-ve-c-parametresi.md)
+    - [Keşif–Sömürü İkilemini Sayılarla Görmek: Çok Kollu Haydut, ε-Greedy ve UCB](ek-notlar/2026-11-30-cok-kollu-haydut-kesif-somuru-epsilon-greedy-ucb.md)
 
 ## Nasıl Kullanılır?
 

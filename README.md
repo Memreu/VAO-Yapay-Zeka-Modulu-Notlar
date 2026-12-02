@@ -39,6 +39,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Doğrusal SVM'i Sıfırdan Yazmak: Hinge Kaybı, Alt-Gradyan İnişi ve C'nin Etkisi](ek-notlar/2026-11-29-dogrusal-svm-sifirdan-hinge-kaybi-ve-c-parametresi.md)
     - [Keşif–Sömürü İkilemini Sayılarla Görmek: Çok Kollu Haydut, ε-Greedy ve UCB](ek-notlar/2026-11-30-cok-kollu-haydut-kesif-somuru-epsilon-greedy-ucb.md)
     - [Bagging ve Rastgele Ormanı Sıfırdan Yazmak: Bootstrap, OOB Hatası ve Ağaçlar Arası Korelasyon](ek-notlar/2026-12-01-bagging-ve-rastgele-orman-sifirdan-bootstrap-oob.md)
+    - [Gradyan Artırmayı (Gradient Boosting) Sıfırdan Yazmak: Artıklara Ağaç Uydurmak, Öğrenme Oranı ve Erken Durdurma](ek-notlar/2026-12-02-gradyan-artirma-sifirdan-artiklar-ogrenme-orani-erken-durdurma.md)
 
 ## Nasıl Kullanılır?
 

@@ -42,6 +42,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Gradyan Artırmayı (Gradient Boosting) Sıfırdan Yazmak: Artıklara Ağaç Uydurmak, Öğrenme Oranı ve Erken Durdurma](ek-notlar/2026-12-02-gradyan-artirma-sifirdan-artiklar-ogrenme-orani-erken-durdurma.md)
     - [Fisher LDA'yı Sıfırdan Yazmak: Sınıf İçi Saçılım, PCA'nın Kaçırdığı Yön ve Ölçek Değişmezliği](ek-notlar/2026-12-03-fisher-lda-sifirdan-sinif-ici-sacilim-ve-pca-farki.md)
     - [Lojistik Regresyonu Sıfırdan Yazmak: Log-Kayıp, (p − y)·x Gradyanı ve Ayrılabilir Veride Patlayan Ağırlıklar](ek-notlar/2026-12-04-lojistik-regresyon-sifirdan-log-kayip-gradyan-ve-ayrilabilirlik.md)
+    - [Gauss Karışım Modeli ve EM Algoritmasını Sıfırdan Yazmak: Yumuşak Kümeleme, Sorumluluklar ve Çöken Varyans](ek-notlar/2026-12-05-gauss-karisim-modeli-ve-em-sifirdan-yumusak-kumeleme.md)
 
 ## Nasıl Kullanılır?
 

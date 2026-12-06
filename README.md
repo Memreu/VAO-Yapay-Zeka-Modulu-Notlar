@@ -43,6 +43,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Fisher LDA'yı Sıfırdan Yazmak: Sınıf İçi Saçılım, PCA'nın Kaçırdığı Yön ve Ölçek Değişmezliği](ek-notlar/2026-12-03-fisher-lda-sifirdan-sinif-ici-sacilim-ve-pca-farki.md)
     - [Lojistik Regresyonu Sıfırdan Yazmak: Log-Kayıp, (p − y)·x Gradyanı ve Ayrılabilir Veride Patlayan Ağırlıklar](ek-notlar/2026-12-04-lojistik-regresyon-sifirdan-log-kayip-gradyan-ve-ayrilabilirlik.md)
     - [Gauss Karışım Modeli ve EM Algoritmasını Sıfırdan Yazmak: Yumuşak Kümeleme, Sorumluluklar ve Çöken Varyans](ek-notlar/2026-12-05-gauss-karisim-modeli-ve-em-sifirdan-yumusak-kumeleme.md)
+    - [Momentum, RMSProp ve Adam'ı Sıfırdan Yazmak: Kötü Koşullu Vadi, Bias Düzeltmesi ve Adam'ın Kör Noktası](ek-notlar/2026-12-06-momentum-rmsprop-adam-sifirdan-kotu-kosullu-vadi.md)
 
 ## Nasıl Kullanılır?
 

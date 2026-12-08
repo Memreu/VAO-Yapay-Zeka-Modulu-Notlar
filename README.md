@@ -45,6 +45,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Gauss Karışım Modeli ve EM Algoritmasını Sıfırdan Yazmak: Yumuşak Kümeleme, Sorumluluklar ve Çöken Varyans](ek-notlar/2026-12-05-gauss-karisim-modeli-ve-em-sifirdan-yumusak-kumeleme.md)
     - [Momentum, RMSProp ve Adam'ı Sıfırdan Yazmak: Kötü Koşullu Vadi, Bias Düzeltmesi ve Adam'ın Kör Noktası](ek-notlar/2026-12-06-momentum-rmsprop-adam-sifirdan-kotu-kosullu-vadi.md)
     - [k-En Yakın Komşuyu (k-NN) Sıfırdan Yazmak: k Seçimi, Ölçekleme Tuzağı ve Boyut Laneti](ek-notlar/2026-12-07-k-en-yakin-komsu-sifirdan-k-secimi-olcekleme-boyut-laneti.md)
+    - [DBSCAN'i Sıfırdan Yazmak: Yoğunluk Tabanlı Kümeleme, k-Mesafe Grafiğiyle eps Seçimi ve Tek eps'in Yetmediği Yer](ek-notlar/2026-12-08-dbscan-sifirdan-yogunluk-tabanli-kumeleme-eps-secimi.md)
 
 ## Nasıl Kullanılır?
 

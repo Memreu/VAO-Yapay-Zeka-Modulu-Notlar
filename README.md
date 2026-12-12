@@ -49,6 +49,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Hiyerarşik Kümelemeyi Sıfırdan Yazmak: Single, Complete, Average ve Ward Bağlantısı, Dendrogramı Kesmek ve Zincirleme Etkisi](ek-notlar/2026-12-09-hiyerarsik-kumeleme-sifirdan-baglanti-turleri-dendrogram.md)
     - [Olasılık Kalibrasyonunu Sıfırdan Yazmak: Güvenilirlik Diyagramı, Brier/ECE, Platt Ölçeklemesi ve İzotonik Regresyon](ek-notlar/2026-12-10-olasilik-kalibrasyonu-sifirdan-platt-izotonik-guvenilirlik-diyagrami.md)
     - [AdaBoost'u Sıfırdan Yazmak: Örnek Ağırlıkları, α Formülünün Kaynağı (Üstel Kayıp) ve Etiket Gürültüsüne Duyarlılık](ek-notlar/2026-12-11-adaboost-sifirdan-ustel-kayip-ornek-agirliklari-ve-gurultu.md)
+    - [Evrişim (Convolution) Katmanını Sıfırdan Yazmak: Dolgu, Adım, Çıktı Boyutu, Havuzlama ve Parametre Paylaşımı](ek-notlar/2026-12-12-evrisim-katmanini-sifirdan-yazmak-dolgu-adim-havuzlama-parametre-paylasimi.md)
 
 ## Nasıl Kullanılır?
 

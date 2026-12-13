@@ -50,6 +50,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Olasılık Kalibrasyonunu Sıfırdan Yazmak: Güvenilirlik Diyagramı, Brier/ECE, Platt Ölçeklemesi ve İzotonik Regresyon](ek-notlar/2026-12-10-olasilik-kalibrasyonu-sifirdan-platt-izotonik-guvenilirlik-diyagrami.md)
     - [AdaBoost'u Sıfırdan Yazmak: Örnek Ağırlıkları, α Formülünün Kaynağı (Üstel Kayıp) ve Etiket Gürültüsüne Duyarlılık](ek-notlar/2026-12-11-adaboost-sifirdan-ustel-kayip-ornek-agirliklari-ve-gurultu.md)
     - [Evrişim (Convolution) Katmanını Sıfırdan Yazmak: Dolgu, Adım, Çıktı Boyutu, Havuzlama ve Parametre Paylaşımı](ek-notlar/2026-12-12-evrisim-katmanini-sifirdan-yazmak-dolgu-adim-havuzlama-parametre-paylasimi.md)
+    - [Ağırlık Başlatmayı Sıfırdan Anlamak: Sönen/Patlayan Aktivasyonlar, Xavier ve He Başlatma, Simetri Sorunu](ek-notlar/2026-12-13-agirlik-baslatma-sifirdan-xavier-he-sonen-patlayan-aktivasyonlar.md)
 
 ## Nasıl Kullanılır?
 

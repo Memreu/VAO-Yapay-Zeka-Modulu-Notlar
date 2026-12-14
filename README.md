@@ -51,6 +51,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [AdaBoost'u Sıfırdan Yazmak: Örnek Ağırlıkları, α Formülünün Kaynağı (Üstel Kayıp) ve Etiket Gürültüsüne Duyarlılık](ek-notlar/2026-12-11-adaboost-sifirdan-ustel-kayip-ornek-agirliklari-ve-gurultu.md)
     - [Evrişim (Convolution) Katmanını Sıfırdan Yazmak: Dolgu, Adım, Çıktı Boyutu, Havuzlama ve Parametre Paylaşımı](ek-notlar/2026-12-12-evrisim-katmanini-sifirdan-yazmak-dolgu-adim-havuzlama-parametre-paylasimi.md)
     - [Ağırlık Başlatmayı Sıfırdan Anlamak: Sönen/Patlayan Aktivasyonlar, Xavier ve He Başlatma, Simetri Sorunu](ek-notlar/2026-12-13-agirlik-baslatma-sifirdan-xavier-he-sonen-patlayan-aktivasyonlar.md)
+    - [Toplu Normalizasyonu (Batch Normalization) Sıfırdan Yazmak: İleri/Geri Geçiş, Ölçek Değişmezliği ve Eğitim–Çıkarım Modu Tuzağı](ek-notlar/2026-12-14-toplu-normalizasyon-batch-norm-sifirdan-ileri-geri-egitim-cikarim-modu.md)
 
 ## Nasıl Kullanılır?
 

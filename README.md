@@ -52,6 +52,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Evrişim (Convolution) Katmanını Sıfırdan Yazmak: Dolgu, Adım, Çıktı Boyutu, Havuzlama ve Parametre Paylaşımı](ek-notlar/2026-12-12-evrisim-katmanini-sifirdan-yazmak-dolgu-adim-havuzlama-parametre-paylasimi.md)
     - [Ağırlık Başlatmayı Sıfırdan Anlamak: Sönen/Patlayan Aktivasyonlar, Xavier ve He Başlatma, Simetri Sorunu](ek-notlar/2026-12-13-agirlik-baslatma-sifirdan-xavier-he-sonen-patlayan-aktivasyonlar.md)
     - [Toplu Normalizasyonu (Batch Normalization) Sıfırdan Yazmak: İleri/Geri Geçiş, Ölçek Değişmezliği ve Eğitim–Çıkarım Modu Tuzağı](ek-notlar/2026-12-14-toplu-normalizasyon-batch-norm-sifirdan-ileri-geri-egitim-cikarim-modu.md)
+    - [Dropout'u Sıfırdan Yazmak: Ters Dropout, 1/(1−p) Ölçeği, Aşırı Güven ve MC Dropout](ek-notlar/2026-12-15-dropout-sifirdan-ters-dropout-olcekleme-mc-dropout.md)
 
 ## Nasıl Kullanılır?
 

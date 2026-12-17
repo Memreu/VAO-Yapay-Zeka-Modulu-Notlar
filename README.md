@@ -54,6 +54,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Toplu Normalizasyonu (Batch Normalization) Sıfırdan Yazmak: İleri/Geri Geçiş, Ölçek Değişmezliği ve Eğitim–Çıkarım Modu Tuzağı](ek-notlar/2026-12-14-toplu-normalizasyon-batch-norm-sifirdan-ileri-geri-egitim-cikarim-modu.md)
     - [Dropout'u Sıfırdan Yazmak: Ters Dropout, 1/(1−p) Ölçeği, Aşırı Güven ve MC Dropout](ek-notlar/2026-12-15-dropout-sifirdan-ters-dropout-olcekleme-mc-dropout.md)
     - [Tekrarlayan Sinir Ağını (RNN) ve Zaman İçinde Geri Yayılımı (BPTT) Sıfırdan Yazmak: Sönen/Patlayan Gradyan, Gradyan Kırpma ve Kesik BPTT](ek-notlar/2026-12-16-rnn-ve-zaman-icinde-geri-yayilim-bptt-sonen-patlayan-gradyan-kirpma.md)
+    - [LSTM'i Sıfırdan Yazmak: Hücre Durumu, Kapılar, Sönmeyen Gradyan Yolu ve Unutma Kapısı Sapması](ek-notlar/2026-12-17-lstm-sifirdan-hucre-durumu-kapilar-unutma-kapisi-sapmasi.md)
 
 ## Nasıl Kullanılır?
 

@@ -55,6 +55,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Dropout'u Sıfırdan Yazmak: Ters Dropout, 1/(1−p) Ölçeği, Aşırı Güven ve MC Dropout](ek-notlar/2026-12-15-dropout-sifirdan-ters-dropout-olcekleme-mc-dropout.md)
     - [Tekrarlayan Sinir Ağını (RNN) ve Zaman İçinde Geri Yayılımı (BPTT) Sıfırdan Yazmak: Sönen/Patlayan Gradyan, Gradyan Kırpma ve Kesik BPTT](ek-notlar/2026-12-16-rnn-ve-zaman-icinde-geri-yayilim-bptt-sonen-patlayan-gradyan-kirpma.md)
     - [LSTM'i Sıfırdan Yazmak: Hücre Durumu, Kapılar, Sönmeyen Gradyan Yolu ve Unutma Kapısı Sapması](ek-notlar/2026-12-17-lstm-sifirdan-hucre-durumu-kapilar-unutma-kapisi-sapmasi.md)
+    - [Softmax ve Çapraz Entropiyi Sıfırdan Yazmak: Log-Sum-Exp, p − y Gradyanı, Sıcaklık ve Etiket Yumuşatma](ek-notlar/2026-12-18-softmax-ve-capraz-entropi-sifirdan-log-sum-exp-sicaklik-etiket-yumusatma.md)
 
 ## Nasıl Kullanılır?
 

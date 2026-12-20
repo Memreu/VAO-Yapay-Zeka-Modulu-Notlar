@@ -57,6 +57,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [LSTM'i Sıfırdan Yazmak: Hücre Durumu, Kapılar, Sönmeyen Gradyan Yolu ve Unutma Kapısı Sapması](ek-notlar/2026-12-17-lstm-sifirdan-hucre-durumu-kapilar-unutma-kapisi-sapmasi.md)
     - [Softmax ve Çapraz Entropiyi Sıfırdan Yazmak: Log-Sum-Exp, p − y Gradyanı, Sıcaklık ve Etiket Yumuşatma](ek-notlar/2026-12-18-softmax-ve-capraz-entropi-sifirdan-log-sum-exp-sicaklik-etiket-yumusatma.md)
     - [Word2Vec'i Sıfırdan Yazmak: Skip-Gram, Negatif Örnekleme, Kaydırılmış PMI ve Vektör Analojileri](ek-notlar/2026-12-19-word2vec-skip-gram-negatif-ornekleme-sifirdan-pmi-analoji.md)
+    - [Değer Yinelemesi ve Politika Yinelemesini Sıfırdan Yazmak: Kaygan Izgara, Bellman Güncellemesi, Büzülme ve Adım Ödülünün Politikayı Değiştirmesi](ek-notlar/2026-12-20-deger-ve-politika-yinelemesi-sifirdan-kaygan-izgara-bellman.md)
 
 ## Nasıl Kullanılır?
 

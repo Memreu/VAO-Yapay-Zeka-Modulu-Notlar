@@ -59,6 +59,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Word2Vec'i Sıfırdan Yazmak: Skip-Gram, Negatif Örnekleme, Kaydırılmış PMI ve Vektör Analojileri](ek-notlar/2026-12-19-word2vec-skip-gram-negatif-ornekleme-sifirdan-pmi-analoji.md)
     - [Değer Yinelemesi ve Politika Yinelemesini Sıfırdan Yazmak: Kaygan Izgara, Bellman Güncellemesi, Büzülme ve Adım Ödülünün Politikayı Değiştirmesi](ek-notlar/2026-12-20-deger-ve-politika-yinelemesi-sifirdan-kaygan-izgara-bellman.md)
     - [Yanlılık–Varyans Ayrışımını Sıfırdan Ölçmek: Monte Carlo ile Bias², Varyans ve Gürültü, Polinom Derecesi ve Ridge](ek-notlar/2026-12-21-yanlilik-varyans-ayrisimi-sifirdan-monte-carlo-polinom-ridge.md)
+    - [Otokodlayıcıyı (Autoencoder) Sıfırdan Yazmak: Doğrusal AE = PCA, Darboğaz Boyutu, Anomali Tespiti ve Gürültü Giderme](ek-notlar/2026-12-22-otokodlayici-autoencoder-sifirdan-pca-baglantisi-darbogaz-anomali-gurultu-giderme.md)
 
 ## Nasıl Kullanılır?
 

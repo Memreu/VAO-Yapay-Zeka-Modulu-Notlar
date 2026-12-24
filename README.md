@@ -61,6 +61,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Yanlılık–Varyans Ayrışımını Sıfırdan Ölçmek: Monte Carlo ile Bias², Varyans ve Gürültü, Polinom Derecesi ve Ridge](ek-notlar/2026-12-21-yanlilik-varyans-ayrisimi-sifirdan-monte-carlo-polinom-ridge.md)
     - [Otokodlayıcıyı (Autoencoder) Sıfırdan Yazmak: Doğrusal AE = PCA, Darboğaz Boyutu, Anomali Tespiti ve Gürültü Giderme](ek-notlar/2026-12-22-otokodlayici-autoencoder-sifirdan-pca-baglantisi-darbogaz-anomali-gurultu-giderme.md)
     - [Politika Gradyanını (REINFORCE) Sıfırdan Yazmak: Log-Türev Hilesi, Taban Çizgisi ve Deterministik Politikanın Yetmediği Koridor](ek-notlar/2026-12-23-politika-gradyani-reinforce-sifirdan-log-turev-hilesi-taban-cizgisi-stokastik-politika.md)
+    - [SARSA ile Q-Learning'i Sıfırdan Karşılaştırmak: Uçurum Yürüyüşü, On-Policy / Off-Policy Farkı ve Expected SARSA](ek-notlar/2026-12-24-sarsa-ve-q-learning-sifirdan-ucurum-yuruyusu-on-policy-off-policy-expected-sarsa.md)
 
 ## Nasıl Kullanılır?
 

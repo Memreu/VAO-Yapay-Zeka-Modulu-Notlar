@@ -62,6 +62,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Otokodlayıcıyı (Autoencoder) Sıfırdan Yazmak: Doğrusal AE = PCA, Darboğaz Boyutu, Anomali Tespiti ve Gürültü Giderme](ek-notlar/2026-12-22-otokodlayici-autoencoder-sifirdan-pca-baglantisi-darbogaz-anomali-gurultu-giderme.md)
     - [Politika Gradyanını (REINFORCE) Sıfırdan Yazmak: Log-Türev Hilesi, Taban Çizgisi ve Deterministik Politikanın Yetmediği Koridor](ek-notlar/2026-12-23-politika-gradyani-reinforce-sifirdan-log-turev-hilesi-taban-cizgisi-stokastik-politika.md)
     - [SARSA ile Q-Learning'i Sıfırdan Karşılaştırmak: Uçurum Yürüyüşü, On-Policy / Off-Policy Farkı ve Expected SARSA](ek-notlar/2026-12-24-sarsa-ve-q-learning-sifirdan-ucurum-yuruyusu-on-policy-off-policy-expected-sarsa.md)
+    - [Çekirdek Hilesini (Kernel Trick) Sıfırdan Yazmak: Çekirdek Ridge Regresyonu, RBF'de γ ve λ Seçimi, Geçerli Çekirdek Testi ve Rastgele Fourier Özellikleri](ek-notlar/2026-12-25-cekirdek-hilesi-sifirdan-kernel-ridge-rbf-gamma-rastgele-fourier.md)
 
 ## Nasıl Kullanılır?
 

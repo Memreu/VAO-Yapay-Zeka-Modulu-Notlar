@@ -63,6 +63,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Politika Gradyanını (REINFORCE) Sıfırdan Yazmak: Log-Türev Hilesi, Taban Çizgisi ve Deterministik Politikanın Yetmediği Koridor](ek-notlar/2026-12-23-politika-gradyani-reinforce-sifirdan-log-turev-hilesi-taban-cizgisi-stokastik-politika.md)
     - [SARSA ile Q-Learning'i Sıfırdan Karşılaştırmak: Uçurum Yürüyüşü, On-Policy / Off-Policy Farkı ve Expected SARSA](ek-notlar/2026-12-24-sarsa-ve-q-learning-sifirdan-ucurum-yuruyusu-on-policy-off-policy-expected-sarsa.md)
     - [Çekirdek Hilesini (Kernel Trick) Sıfırdan Yazmak: Çekirdek Ridge Regresyonu, RBF'de γ ve λ Seçimi, Geçerli Çekirdek Testi ve Rastgele Fourier Özellikleri](ek-notlar/2026-12-25-cekirdek-hilesi-sifirdan-kernel-ridge-rbf-gamma-rastgele-fourier.md)
+    - [Gizli Markov Modelini (HMM) Sıfırdan Yazmak: İleri Algoritma, Viterbi, İleri–Geri ile Sonsal Olasılıklar, Alt Taşma ve Baum–Welch](ek-notlar/2026-12-26-gizli-markov-modeli-hmm-sifirdan-ileri-algoritma-viterbi-ileri-geri-baum-welch.md)
 
 ## Nasıl Kullanılır?
 

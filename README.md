@@ -64,6 +64,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [SARSA ile Q-Learning'i Sıfırdan Karşılaştırmak: Uçurum Yürüyüşü, On-Policy / Off-Policy Farkı ve Expected SARSA](ek-notlar/2026-12-24-sarsa-ve-q-learning-sifirdan-ucurum-yuruyusu-on-policy-off-policy-expected-sarsa.md)
     - [Çekirdek Hilesini (Kernel Trick) Sıfırdan Yazmak: Çekirdek Ridge Regresyonu, RBF'de γ ve λ Seçimi, Geçerli Çekirdek Testi ve Rastgele Fourier Özellikleri](ek-notlar/2026-12-25-cekirdek-hilesi-sifirdan-kernel-ridge-rbf-gamma-rastgele-fourier.md)
     - [Gizli Markov Modelini (HMM) Sıfırdan Yazmak: İleri Algoritma, Viterbi, İleri–Geri ile Sonsal Olasılıklar, Alt Taşma ve Baum–Welch](ek-notlar/2026-12-26-gizli-markov-modeli-hmm-sifirdan-ileri-algoritma-viterbi-ileri-geri-baum-welch.md)
+    - [t-SNE'yi Sıfırdan Yazmak: Perplexity ile σ'nın İkili Aranması, Kalabalık Sorunu, Student-t Çekirdeği ve Haritayı Yanlış Okumamak](ek-notlar/2026-12-27-t-sne-sifirdan-perplexity-ikili-arama-kalabalik-sorunu-student-t-erken-abartma.md)
 
 ## Nasıl Kullanılır?
 

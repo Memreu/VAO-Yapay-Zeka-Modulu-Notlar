@@ -65,6 +65,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Çekirdek Hilesini (Kernel Trick) Sıfırdan Yazmak: Çekirdek Ridge Regresyonu, RBF'de γ ve λ Seçimi, Geçerli Çekirdek Testi ve Rastgele Fourier Özellikleri](ek-notlar/2026-12-25-cekirdek-hilesi-sifirdan-kernel-ridge-rbf-gamma-rastgele-fourier.md)
     - [Gizli Markov Modelini (HMM) Sıfırdan Yazmak: İleri Algoritma, Viterbi, İleri–Geri ile Sonsal Olasılıklar, Alt Taşma ve Baum–Welch](ek-notlar/2026-12-26-gizli-markov-modeli-hmm-sifirdan-ileri-algoritma-viterbi-ileri-geri-baum-welch.md)
     - [t-SNE'yi Sıfırdan Yazmak: Perplexity ile σ'nın İkili Aranması, Kalabalık Sorunu, Student-t Çekirdeği ve Haritayı Yanlış Okumamak](ek-notlar/2026-12-27-t-sne-sifirdan-perplexity-ikili-arama-kalabalik-sorunu-student-t-erken-abartma.md)
+    - [Matris Ayrıştırma ile Öneri Sistemini Sıfırdan Yazmak: İşbirlikçi Filtreleme, Sapma Terimleri, SGD ve ALS, Boşları 0 Saymanın Bedeli ve Soğuk Başlangıç](ek-notlar/2026-12-28-matris-ayristirma-ile-oneri-sistemi-sifirdan-isbirlikci-filtreleme-sgd-als-soguk-baslangic.md)
 
 ## Nasıl Kullanılır?
 

@@ -66,6 +66,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Gizli Markov Modelini (HMM) Sıfırdan Yazmak: İleri Algoritma, Viterbi, İleri–Geri ile Sonsal Olasılıklar, Alt Taşma ve Baum–Welch](ek-notlar/2026-12-26-gizli-markov-modeli-hmm-sifirdan-ileri-algoritma-viterbi-ileri-geri-baum-welch.md)
     - [t-SNE'yi Sıfırdan Yazmak: Perplexity ile σ'nın İkili Aranması, Kalabalık Sorunu, Student-t Çekirdeği ve Haritayı Yanlış Okumamak](ek-notlar/2026-12-27-t-sne-sifirdan-perplexity-ikili-arama-kalabalik-sorunu-student-t-erken-abartma.md)
     - [Matris Ayrıştırma ile Öneri Sistemini Sıfırdan Yazmak: İşbirlikçi Filtreleme, Sapma Terimleri, SGD ve ALS, Boşları 0 Saymanın Bedeli ve Soğuk Başlangıç](ek-notlar/2026-12-28-matris-ayristirma-ile-oneri-sistemi-sifirdan-isbirlikci-filtreleme-sgd-als-soguk-baslangic.md)
+    - [İzolasyon Ormanını (Isolation Forest) Sıfırdan Yazmak: Yol Uzunluğu, c(n) Normalleştirmesi, Alt Örneklem ψ, Maskeleme ve Eksen-Paralel Kesimlerin Kör Noktası](ek-notlar/2026-12-29-izolasyon-ormani-isolation-forest-sifirdan-yol-uzunlugu-c-n-alt-orneklem-maskeleme.md)
 
 ## Nasıl Kullanılır?
 

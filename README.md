@@ -67,6 +67,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [t-SNE'yi Sıfırdan Yazmak: Perplexity ile σ'nın İkili Aranması, Kalabalık Sorunu, Student-t Çekirdeği ve Haritayı Yanlış Okumamak](ek-notlar/2026-12-27-t-sne-sifirdan-perplexity-ikili-arama-kalabalik-sorunu-student-t-erken-abartma.md)
     - [Matris Ayrıştırma ile Öneri Sistemini Sıfırdan Yazmak: İşbirlikçi Filtreleme, Sapma Terimleri, SGD ve ALS, Boşları 0 Saymanın Bedeli ve Soğuk Başlangıç](ek-notlar/2026-12-28-matris-ayristirma-ile-oneri-sistemi-sifirdan-isbirlikci-filtreleme-sgd-als-soguk-baslangic.md)
     - [İzolasyon Ormanını (Isolation Forest) Sıfırdan Yazmak: Yol Uzunluğu, c(n) Normalleştirmesi, Alt Örneklem ψ, Maskeleme ve Eksen-Paralel Kesimlerin Kör Noktası](ek-notlar/2026-12-29-izolasyon-ormani-isolation-forest-sifirdan-yol-uzunlugu-c-n-alt-orneklem-maskeleme.md)
+    - [Gauss Süreci Regresyonunu Sıfırdan Yazmak: Sonsal Ortalama ve Varyans, Cholesky, Marjinal Olabilirlikle Hiperparametre Seçimi ve Bayesçi Optimizasyon](ek-notlar/2026-12-30-gauss-sureci-regresyonu-sifirdan-sonsal-varyans-cholesky-marjinal-olabilirlik-bayesci-optimizasyon.md)
 
 ## Nasıl Kullanılır?
 

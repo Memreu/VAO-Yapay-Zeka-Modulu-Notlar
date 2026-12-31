@@ -68,6 +68,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Matris Ayrıştırma ile Öneri Sistemini Sıfırdan Yazmak: İşbirlikçi Filtreleme, Sapma Terimleri, SGD ve ALS, Boşları 0 Saymanın Bedeli ve Soğuk Başlangıç](ek-notlar/2026-12-28-matris-ayristirma-ile-oneri-sistemi-sifirdan-isbirlikci-filtreleme-sgd-als-soguk-baslangic.md)
     - [İzolasyon Ormanını (Isolation Forest) Sıfırdan Yazmak: Yol Uzunluğu, c(n) Normalleştirmesi, Alt Örneklem ψ, Maskeleme ve Eksen-Paralel Kesimlerin Kör Noktası](ek-notlar/2026-12-29-izolasyon-ormani-isolation-forest-sifirdan-yol-uzunlugu-c-n-alt-orneklem-maskeleme.md)
     - [Gauss Süreci Regresyonunu Sıfırdan Yazmak: Sonsal Ortalama ve Varyans, Cholesky, Marjinal Olabilirlikle Hiperparametre Seçimi ve Bayesçi Optimizasyon](ek-notlar/2026-12-30-gauss-sureci-regresyonu-sifirdan-sonsal-varyans-cholesky-marjinal-olabilirlik-bayesci-optimizasyon.md)
+    - [Kalman Filtresini Sıfırdan Yazmak: Öngörü–Güncelleme, Kalman Kazancı, RTS Düzleştirici, Q/R Ayarı ve NIS ile Tutarlılık Testi](ek-notlar/2026-12-31-kalman-filtresi-sifirdan-ongoru-guncelleme-kazanc-rts-duzlestirici-q-r-ayari-nis.md)
 
 ## Nasıl Kullanılır?
 

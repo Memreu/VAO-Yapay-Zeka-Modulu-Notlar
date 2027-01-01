@@ -69,6 +69,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [İzolasyon Ormanını (Isolation Forest) Sıfırdan Yazmak: Yol Uzunluğu, c(n) Normalleştirmesi, Alt Örneklem ψ, Maskeleme ve Eksen-Paralel Kesimlerin Kör Noktası](ek-notlar/2026-12-29-izolasyon-ormani-isolation-forest-sifirdan-yol-uzunlugu-c-n-alt-orneklem-maskeleme.md)
     - [Gauss Süreci Regresyonunu Sıfırdan Yazmak: Sonsal Ortalama ve Varyans, Cholesky, Marjinal Olabilirlikle Hiperparametre Seçimi ve Bayesçi Optimizasyon](ek-notlar/2026-12-30-gauss-sureci-regresyonu-sifirdan-sonsal-varyans-cholesky-marjinal-olabilirlik-bayesci-optimizasyon.md)
     - [Kalman Filtresini Sıfırdan Yazmak: Öngörü–Güncelleme, Kalman Kazancı, RTS Düzleştirici, Q/R Ayarı ve NIS ile Tutarlılık Testi](ek-notlar/2026-12-31-kalman-filtresi-sifirdan-ongoru-guncelleme-kazanc-rts-duzlestirici-q-r-ayari-nis.md)
+    - [Perceptron'u Sıfırdan Yazmak: Güncelleme Kuralı, Novikoff Yakınsama Sınırı (R/γ)², XOR Döngüsü, Ortalama Perceptron ve Çekirdek Perceptron](ek-notlar/2027-01-01-perceptron-sifirdan-guncelleme-kurali-novikoff-siniri-xor-dongusu-ortalama-cekirdek-perceptron.md)
 
 ## Nasıl Kullanılır?
 

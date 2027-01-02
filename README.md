@@ -70,6 +70,7 @@ Eğitim boyunca öğrendiğim teorik bilgileri ve pratik uygulamaları derli top
     - [Gauss Süreci Regresyonunu Sıfırdan Yazmak: Sonsal Ortalama ve Varyans, Cholesky, Marjinal Olabilirlikle Hiperparametre Seçimi ve Bayesçi Optimizasyon](ek-notlar/2026-12-30-gauss-sureci-regresyonu-sifirdan-sonsal-varyans-cholesky-marjinal-olabilirlik-bayesci-optimizasyon.md)
     - [Kalman Filtresini Sıfırdan Yazmak: Öngörü–Güncelleme, Kalman Kazancı, RTS Düzleştirici, Q/R Ayarı ve NIS ile Tutarlılık Testi](ek-notlar/2026-12-31-kalman-filtresi-sifirdan-ongoru-guncelleme-kazanc-rts-duzlestirici-q-r-ayari-nis.md)
     - [Perceptron'u Sıfırdan Yazmak: Güncelleme Kuralı, Novikoff Yakınsama Sınırı (R/γ)², XOR Döngüsü, Ortalama Perceptron ve Çekirdek Perceptron](ek-notlar/2027-01-01-perceptron-sifirdan-guncelleme-kurali-novikoff-siniri-xor-dongusu-ortalama-cekirdek-perceptron.md)
+    - [BPE (Byte Pair Encoding) Tokenizasyonunu Sıfırdan Yazmak: Birleştirme Kuralları, Sözlük Boyutu, Türkçe Ekler, Birleştirme Sırası ve Unicode Tuzakları](ek-notlar/2027-01-02-bpe-tokenizasyonu-sifirdan-birlestirme-kurallari-sozluk-boyutu-turkce-ekler-unicode.md)
 
 ## Nasıl Kullanılır?
 
